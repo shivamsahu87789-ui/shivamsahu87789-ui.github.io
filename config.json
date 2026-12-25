@@ -1,6 +1,6 @@
 {
-  "adsEnabled": true,
-  "interstitialEvery": 3,
+  "adsEnabled": false,
+  "interstitialEvery": 1,
   "interstitialMinGapSec": 90,
   "firstInterstitialLevel": 3
 }
